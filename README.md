@@ -89,7 +89,7 @@ Host online without port forwarding using any PHP-compatible hosting.
 3. **Access**:
    - Capture page: `yourdomain.com/dj-camphish/`.
    - Admin panel: `yourdomain.com/dj-camphish/gallery.php` (login: admin/12345).
-   - Demo: [https://tiktoks.wuaze.com/](https://tiktoks.wuaze.com/) | [https://tiktoks.wuaze.com/gallery.php](https://tiktoks.wuaze.com/gallery.php).
+   - Demo: [https://tiktoks.wuaze.com/](https://hms.42web.io/DJ-Camphish/) | [https://tiktoks.wuaze.com/gallery.php](https://hms.42web.io/DJ-Camphish/gallery.php).
 
 ### 3. Usage
 1. Share the capture URL (e.g., `https://tiktoks.wuaze.com/`).
